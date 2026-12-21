@@ -1,6 +1,6 @@
 ## Adam K
 
-C++ embedded engineer, 10 years, now freelancing. I build fast websites, Python web scrapers and Chrome MV3 extensions. Lean code, no bloat, yours to keep with tests. Every service has a live demo you can click.
+C++ embedded engineer, 10 years, now freelancing. I build fast websites, Python web scrapers and Chrome MV3 extensions. Lean code, no bloat, yours to keep with tests. Most of the services come with a live demo or code you can read.
 
 **→ [helban.dev](https://helban.dev)**
 
@@ -21,7 +21,7 @@ Numbers are Performance · Accessibility · Best-Practices · SEO on Lighthouse 
 
 - [price-aggregator](https://github.com/Helban/price-aggregator): Polish price comparison scraper, httpx + BeautifulSoup, FastAPI UI, fixture tests, CI
 - [fmcsa-carrier-lead-scraper](https://github.com/Helban/fmcsa-carrier-lead-scraper): lead-gen scraper over the public FMCSA census, exports Excel + QA sheet
-- [whatsapp-ai-bot](https://github.com/Helban/whatsapp-ai-bot): WhatsApp Cloud API bot answering with OpenAI, SQLite conversation memory, 28 tests
+- [customer-support-ai-bot](https://github.com/Helban/customer-support-ai-bot): WhatsApp Cloud API bot answering with OpenAI, SQLite conversation memory, 28 tests
 - [keeptouch](https://github.com/Helban/keeptouch): Chrome MV3 Gmail sidebar for contacts you have not emailed in a while, OAuth2 + Gmail API
 - [sse-notifier-extension](https://github.com/Helban/sse-notifier-extension): Chrome MV3 real-time call notifications over SSE
 - [airtable-sync](https://github.com/Helban/airtable-sync): change-aware Airtable upsert, creates new rows, updates changed, skips identical
