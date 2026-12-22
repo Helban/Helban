@@ -6,7 +6,7 @@ C++ developer for over 10 years, now freelancing. I build fast websites, Python 
 
 ### Live sites
 
-Hand-coded, no WordPress, no framework, no build step. The exception is the last one, built in Framer.
+Plain HTML, CSS and JavaScript, no WordPress, no framework, no build step. The exception is the last one, built in Framer.
 
 | Site | What it is | PageSpeed mobile |
 | --- | --- | --- |
@@ -30,6 +30,6 @@ Numbers are Performance · Accessibility · Best-Practices · SEO on Lighthouse 
 
 ### Stack
 
-Python (httpx, BeautifulSoup, Playwright, FastAPI, pandas) · JavaScript and Chrome MV3 · n8n · hand-coded HTML/CSS. Background in C++.
+Python (httpx, BeautifulSoup, Playwright, FastAPI, pandas) · JavaScript and Chrome MV3 · n8n · plain HTML/CSS. Background in C++.
 
 Reach me through [helban.dev](https://helban.dev), async, Polish or English.
