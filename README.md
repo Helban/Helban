@@ -6,7 +6,7 @@ C++ embedded engineer, 10 years, now freelancing. I build fast websites, Python 
 
 ### Live sites
 
-Hand-coded, no WordPress, no framework, no build step.
+Hand-coded, no WordPress, no framework, no build step. The exception is the last one, built in Framer.
 
 | Site | What it is | PageSpeed mobile |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Hand-coded, no WordPress, no framework, no build step.
 | [kalkulator.helban.dev](https://kalkulator.helban.dev) | Landing with a live price calculator | 100 · 100 · 100 · 100 |
 | [dropwatch.helban.dev](https://dropwatch.helban.dev) | SaaS product landing | 100 · 100 · 100 · 100 |
 | [wp-speed.helban.dev](https://wp-speed.helban.dev) | WordPress speed case study | 63 → 71 on WordPress, 99 without it (local Lighthouse) |
+| [stan-wody.framer.website](https://stan-wody.framer.website/en/) | Made-up music festival in Framer, CMS, Polish and English ([code](https://github.com/Helban/stan-wody-framer)) | 100 · 100 · 100 · 100 |
 
 Numbers are Performance · Accessibility · Best-Practices · SEO on Lighthouse mobile.
 
