@@ -1,6 +1,6 @@
 ## Adam K
 
-C++ embedded engineer, 10 years, now freelancing. I build fast websites, Python web scrapers and Chrome MV3 extensions. Lean code, no bloat, yours to keep with tests. Most of the services come with a live demo or code you can read.
+C++ developer for over 10 years, now freelancing. I build fast websites, Python web scrapers and Chrome MV3 extensions. Lean code, no bloat, yours to keep with tests. Most of the services come with a live demo or code you can read.
 
 **→ [helban.dev](https://helban.dev)**
 
@@ -30,6 +30,6 @@ Numbers are Performance · Accessibility · Best-Practices · SEO on Lighthouse 
 
 ### Stack
 
-Python (httpx, BeautifulSoup, Playwright, FastAPI, pandas) · JavaScript and Chrome MV3 · n8n · hand-coded HTML/CSS. Background in C++ embedded.
+Python (httpx, BeautifulSoup, Playwright, FastAPI, pandas) · JavaScript and Chrome MV3 · n8n · hand-coded HTML/CSS. Background in C++.
 
 Reach me through [helban.dev](https://helban.dev), async, Polish or English.
