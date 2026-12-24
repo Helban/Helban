@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript, no WordPress, no framework, no build step. The e
 
 | Site | What it is | PageSpeed mobile |
 | --- | --- | --- |
-| [salon.helban.dev](https://salon.helban.dev) | Premium salon, multi-page, JSON-LD | 97 · 100 · 100 · 100 |
+| [salon.helban.dev](https://salon.helban.dev) | Made-up beauty salon where clients book their own visits, in Polish ([code](https://github.com/Helban/beauty-salon-demo)) | 100 · 100 · 100 · 100 |
 | [kalkulator.helban.dev](https://kalkulator.helban.dev) | Landing with a live price calculator | 100 · 100 · 100 · 100 |
 | [dropwatch.helban.dev](https://dropwatch.helban.dev) | SaaS product landing | 100 · 100 · 100 · 100 |
 | [wp-speed.helban.dev](https://wp-speed.helban.dev) | WordPress speed case study | 63 → 71 on WordPress, 99 without it (local Lighthouse) |
