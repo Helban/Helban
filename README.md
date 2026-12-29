@@ -26,7 +26,6 @@ Numbers are Performance · Accessibility · Best-Practices · SEO on Lighthouse 
 - [keeptouch](https://github.com/Helban/keeptouch): Chrome MV3 Gmail sidebar for contacts you have not emailed in a while, OAuth2 + Gmail API
 - [sse-notifier-extension](https://github.com/Helban/sse-notifier-extension): Chrome MV3 real-time call notifications over SSE
 - [airtable-sync](https://github.com/Helban/airtable-sync): change-aware Airtable upsert, creates new rows, updates changed, skips identical
-- [upwork-job-alert](https://github.com/Helban/upwork-job-alert): n8n workflow that emails proposal drafts for new job posts
 
 ### Stack
 
